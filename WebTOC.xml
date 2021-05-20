@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HelpTOC>
+
+  <HelpTOCNode Id="edaf50ef-2e03-48b4-9798-c65e94406262" Title="Jlw.Data.LocalizedContent Namespace" Url="html/N-Jlw.Data.LocalizedContent.htm">
+    <HelpTOCNode Id="98f93676-9e88-4fae-a489-8f6973f6d74f" Title="ILocalizedContentField Interface" Url="html/T-Jlw.Data.LocalizedContent.ILocalizedContentField.htm">
+      <HelpTOCNode Title="ILocalizedContentField Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.ILocalizedContentField.htm" />
+      <HelpTOCNode Title="ILocalizedContentField Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.ILocalizedContentField.htm" />
+      <HelpTOCNode Id="107beaec-07de-4378-a32d-0bdb7193d670" Title="ILocalizedContentField Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.ILocalizedContentField.htm">
+        <HelpTOCNode Title="AuditChangeBy Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.AuditChangeBy.htm" />
+        <HelpTOCNode Title="AuditChangeDate Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.AuditChangeDate.htm" />
+        <HelpTOCNode Title="AuditChangeType Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.AuditChangeType.htm" />
+        <HelpTOCNode Title="DefaultLabel Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.DefaultLabel.htm" />
+        <HelpTOCNode Title="FieldClass Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.FieldClass.htm" />
+        <HelpTOCNode Title="FieldData Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.FieldData.htm" />
+        <HelpTOCNode Title="FieldKey Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.FieldKey.htm" />
+        <HelpTOCNode Title="FieldType Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.FieldType.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.GroupKey.htm" />
+        <HelpTOCNode Title="Id Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.Id.htm" />
+        <HelpTOCNode Title="Order Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.Order.htm" />
+        <HelpTOCNode Title="ParentKey Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.ParentKey.htm" />
+        <HelpTOCNode Title="WrapperClass Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.WrapperClass.htm" />
+        <HelpTOCNode Title="WrapperHtmlEnd Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.WrapperHtmlEnd.htm" />
+        <HelpTOCNode Title="WrapperHtmlStart Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentField.WrapperHtmlStart.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="f7aa31c7-e4ca-47eb-a756-46d487d58f9f" Title="ILocalizedContentFieldRepository Interface" Url="html/T-Jlw.Data.LocalizedContent.ILocalizedContentFieldRepository.htm">
+      <HelpTOCNode Title="ILocalizedContentFieldRepository Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.ILocalizedContentFieldRepository.htm" />
+      <HelpTOCNode Id="2e2c4e10-6f09-47f8-8a78-ec9a5a32e656" Title="ILocalizedContentFieldRepository Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.ILocalizedContentFieldRepository.htm">
+        <HelpTOCNode Title="GetDataTableList Method " Url="html/M-Jlw.Data.LocalizedContent.ILocalizedContentFieldRepository.GetDataTableList.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="518c5185-7e03-4d34-a205-2ba9ee51fde2" Title="ILocalizedContentText Interface" Url="html/T-Jlw.Data.LocalizedContent.ILocalizedContentText.htm">
+      <HelpTOCNode Title="ILocalizedContentText Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.ILocalizedContentText.htm" />
+      <HelpTOCNode Title="ILocalizedContentText Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.ILocalizedContentText.htm" />
+      <HelpTOCNode Id="64869d32-de66-441f-b7e1-1927022fd4e1" Title="ILocalizedContentText Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.ILocalizedContentText.htm">
+        <HelpTOCNode Title="AuditChangeBy Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentText.AuditChangeBy.htm" />
+        <HelpTOCNode Title="AuditChangeDate Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentText.AuditChangeDate.htm" />
+        <HelpTOCNode Title="AuditChangeType Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentText.AuditChangeType.htm" />
+        <HelpTOCNode Title="FieldKey Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentText.FieldKey.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentText.GroupKey.htm" />
+        <HelpTOCNode Title="Language Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentText.Language.htm" />
+        <HelpTOCNode Title="Text Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedContentText.Text.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="45693377-7700-4337-b421-faf55adb13b7" Title="ILocalizedContentTextRepository Interface" Url="html/T-Jlw.Data.LocalizedContent.ILocalizedContentTextRepository.htm">
+      <HelpTOCNode Title="ILocalizedContentTextRepository Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.ILocalizedContentTextRepository.htm" />
+      <HelpTOCNode Id="8d5a3764-fd64-4d1d-81fb-7abca525f68d" Title="ILocalizedContentTextRepository Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.ILocalizedContentTextRepository.htm">
+        <HelpTOCNode Title="GetDataTableList Method " Url="html/M-Jlw.Data.LocalizedContent.ILocalizedContentTextRepository.GetDataTableList.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="5599ee8c-cf4d-435e-b065-59d898706c13" Title="ILocalizedGroupDataItem Interface" Url="html/T-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.htm">
+      <HelpTOCNode Title="ILocalizedGroupDataItem Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.htm" />
+      <HelpTOCNode Title="ILocalizedGroupDataItem Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.htm" />
+      <HelpTOCNode Id="5870fa3e-00b6-4a1a-a33f-c44dad92563a" Title="ILocalizedGroupDataItem Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.htm">
+        <HelpTOCNode Title="AuditChangeBy Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.AuditChangeBy.htm" />
+        <HelpTOCNode Title="AuditChangeDate Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.AuditChangeDate.htm" />
+        <HelpTOCNode Title="AuditChangeType Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.AuditChangeType.htm" />
+        <HelpTOCNode Title="Data Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.Data.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.Description.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.GroupKey.htm" />
+        <HelpTOCNode Title="Id Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.Id.htm" />
+        <HelpTOCNode Title="Key Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.Key.htm" />
+        <HelpTOCNode Title="Language Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.Language.htm" />
+        <HelpTOCNode Title="Order Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.Order.htm" />
+        <HelpTOCNode Title="Value Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDataItem.Value.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="168cf809-55db-4340-8c15-1b576c1d068f" Title="ILocalizedGroupDataItemRepository Interface" Url="html/T-Jlw.Data.LocalizedContent.ILocalizedGroupDataItemRepository.htm">
+      <HelpTOCNode Title="ILocalizedGroupDataItemRepository Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.ILocalizedGroupDataItemRepository.htm" />
+      <HelpTOCNode Id="4c6b3978-e160-4469-bc99-e26fb56852d4" Title="ILocalizedGroupDataItemRepository Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.ILocalizedGroupDataItemRepository.htm">
+        <HelpTOCNode Title="GetDataTableList Method " Url="html/M-Jlw.Data.LocalizedContent.ILocalizedGroupDataItemRepository.GetDataTableList.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="4f112e6f-5dcd-4a3b-a282-4ad832e60680" Title="ILocalizedGroupDatasetItem Interface" Url="html/T-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.htm">
+      <HelpTOCNode Title="ILocalizedGroupDatasetItem Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.htm" />
+      <HelpTOCNode Title="ILocalizedGroupDatasetItem Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.htm" />
+      <HelpTOCNode Id="ef857479-5be1-45f2-862a-1f86fd08e576" Title="ILocalizedGroupDatasetItem Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.htm">
+        <HelpTOCNode Title="Data Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.Data.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.Description.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.GroupKey.htm" />
+        <HelpTOCNode Title="Id Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.Id.htm" />
+        <HelpTOCNode Title="Key Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.Key.htm" />
+        <HelpTOCNode Title="Language Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.Language.htm" />
+        <HelpTOCNode Title="Order Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.Order.htm" />
+        <HelpTOCNode Title="Value Property " Url="html/P-Jlw.Data.LocalizedContent.ILocalizedGroupDatasetItem.Value.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="74a35948-a49d-4c63-b0ef-c0971463546f" Title="LocalizedContentField Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedContentField.htm">
+      <HelpTOCNode Title="LocalizedContentField Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedContentField.htm" />
+      <HelpTOCNode Id="b8b10c8b-42dd-45d9-8a81-c747b7589659" Title="LocalizedContentField Constructor " Url="html/Overload-Jlw.Data.LocalizedContent.LocalizedContentField.-ctor.htm">
+        <HelpTOCNode Title="LocalizedContentField Constructor " Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentField.-ctor.htm" />
+        <HelpTOCNode Title="LocalizedContentField Constructor (Object)" Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentField.-ctor_1.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="d2678870-093d-4d7f-a158-aced09eb32d7" Title="LocalizedContentField Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedContentField.htm">
+        <HelpTOCNode Title="Initialize Method " Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentField.Initialize.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="ddfade74-4d3c-4006-b871-a16c8cf09333" Title="LocalizedContentField Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedContentField.htm">
+        <HelpTOCNode Title="AuditChangeBy Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.AuditChangeBy.htm" />
+        <HelpTOCNode Title="AuditChangeDate Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.AuditChangeDate.htm" />
+        <HelpTOCNode Title="AuditChangeType Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.AuditChangeType.htm" />
+        <HelpTOCNode Title="DefaultLabel Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.DefaultLabel.htm" />
+        <HelpTOCNode Title="FieldClass Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.FieldClass.htm" />
+        <HelpTOCNode Title="FieldData Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.FieldData.htm" />
+        <HelpTOCNode Title="FieldKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.FieldKey.htm" />
+        <HelpTOCNode Title="FieldType Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.FieldType.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.GroupKey.htm" />
+        <HelpTOCNode Title="Id Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.Id.htm" />
+        <HelpTOCNode Title="Order Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.Order.htm" />
+        <HelpTOCNode Title="ParentKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.ParentKey.htm" />
+        <HelpTOCNode Title="WrapperClass Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.WrapperClass.htm" />
+        <HelpTOCNode Title="WrapperHtmlEnd Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.WrapperHtmlEnd.htm" />
+        <HelpTOCNode Title="WrapperHtmlStart Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentField.WrapperHtmlStart.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="adffacc2-ee67-4fde-906e-4966163c5fc9" Title="LocalizedContentFieldDataTablesInput Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.htm">
+      <HelpTOCNode Title="LocalizedContentFieldDataTablesInput Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.htm" />
+      <HelpTOCNode Title="LocalizedContentFieldDataTablesInput Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.htm" />
+      <HelpTOCNode Id="1a43d6d6-def6-4668-ba89-4025dc6eea2b" Title="LocalizedContentFieldDataTablesInput Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.htm">
+        <HelpTOCNode Title="FieldKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.FieldKey.htm" />
+        <HelpTOCNode Title="FieldType Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.FieldType.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.GroupKey.htm" />
+        <HelpTOCNode Title="Id Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.Id.htm" />
+        <HelpTOCNode Title="ParentKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentFieldDataTablesInput.ParentKey.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="50ed6e29-459e-4cf8-a0b1-fe6d99c1c0e2" Title="LocalizedContentFieldRepository Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedContentFieldRepository.htm">
+      <HelpTOCNode Title="LocalizedContentFieldRepository Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedContentFieldRepository.htm" />
+      <HelpTOCNode Title="LocalizedContentFieldRepository Constructor " Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentFieldRepository.-ctor.htm" />
+      <HelpTOCNode Id="7a4732e2-fe09-4854-9528-c5550bcb6e15" Title="LocalizedContentFieldRepository Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedContentFieldRepository.htm">
+        <HelpTOCNode Title="GetDataTableList Method " Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentFieldRepository.GetDataTableList.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="6b8fb95c-2e3c-455a-9227-4920809c9bd6" Title="LocalizedContentFieldRepositoryOptions Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedContentFieldRepositoryOptions.htm">
+      <HelpTOCNode Title="LocalizedContentFieldRepositoryOptions Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedContentFieldRepositoryOptions.htm" />
+      <HelpTOCNode Title="LocalizedContentFieldRepositoryOptions Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedContentFieldRepositoryOptions.htm" />
+      <HelpTOCNode Id="f8fdbc20-04d1-424d-8d67-3c5a3625a4bf" Title="LocalizedContentFieldRepositoryOptions Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedContentFieldRepositoryOptions.htm">
+        <HelpTOCNode Title="ConnectionString Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentFieldRepositoryOptions.ConnectionString.htm" />
+        <HelpTOCNode Title="DbClient Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentFieldRepositoryOptions.DbClient.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="ceca834f-d172-44e1-a072-9c1cf5cd3239" Title="LocalizedContentText Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedContentText.htm">
+      <HelpTOCNode Title="LocalizedContentText Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedContentText.htm" />
+      <HelpTOCNode Id="11b74101-47f6-4dca-92c6-55b765c595c9" Title="LocalizedContentText Constructor " Url="html/Overload-Jlw.Data.LocalizedContent.LocalizedContentText.-ctor.htm">
+        <HelpTOCNode Title="LocalizedContentText Constructor " Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentText.-ctor.htm" />
+        <HelpTOCNode Title="LocalizedContentText Constructor (Object)" Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentText.-ctor_1.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="c4fc3aa5-6d10-442d-8188-52acbe654688" Title="LocalizedContentText Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedContentText.htm">
+        <HelpTOCNode Title="Initialize Method " Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentText.Initialize.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="927f7590-bcda-4d2c-87b6-09f882a732b6" Title="LocalizedContentText Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedContentText.htm">
+        <HelpTOCNode Title="AuditChangeBy Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentText.AuditChangeBy.htm" />
+        <HelpTOCNode Title="AuditChangeDate Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentText.AuditChangeDate.htm" />
+        <HelpTOCNode Title="AuditChangeType Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentText.AuditChangeType.htm" />
+        <HelpTOCNode Title="FieldKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentText.FieldKey.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentText.GroupKey.htm" />
+        <HelpTOCNode Title="Language Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentText.Language.htm" />
+        <HelpTOCNode Title="Text Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentText.Text.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="7cdc07af-827c-4bf4-8ebd-9fc6ae4cf244" Title="LocalizedContentTextDataTablesInput Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedContentTextDataTablesInput.htm">
+      <HelpTOCNode Title="LocalizedContentTextDataTablesInput Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedContentTextDataTablesInput.htm" />
+      <HelpTOCNode Title="LocalizedContentTextDataTablesInput Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedContentTextDataTablesInput.htm" />
+      <HelpTOCNode Id="3b3c62dd-7832-48bc-a774-6c2143312bdf" Title="LocalizedContentTextDataTablesInput Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedContentTextDataTablesInput.htm">
+        <HelpTOCNode Title="FieldKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentTextDataTablesInput.FieldKey.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentTextDataTablesInput.GroupKey.htm" />
+        <HelpTOCNode Title="Language Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentTextDataTablesInput.Language.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="371cee8b-9fa2-409c-84cf-b86406ee0a52" Title="LocalizedContentTextRepository Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedContentTextRepository.htm">
+      <HelpTOCNode Title="LocalizedContentTextRepository Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedContentTextRepository.htm" />
+      <HelpTOCNode Title="LocalizedContentTextRepository Constructor " Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentTextRepository.-ctor.htm" />
+      <HelpTOCNode Id="c73d094b-1880-418c-bd8c-61e7bfc5d5f3" Title="LocalizedContentTextRepository Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedContentTextRepository.htm">
+        <HelpTOCNode Title="GetDataTableList Method " Url="html/M-Jlw.Data.LocalizedContent.LocalizedContentTextRepository.GetDataTableList.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="b6eb2d61-60ea-4ca9-9086-03673f9f3db9" Title="LocalizedContentTextRepositoryOptions Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedContentTextRepositoryOptions.htm">
+      <HelpTOCNode Title="LocalizedContentTextRepositoryOptions Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedContentTextRepositoryOptions.htm" />
+      <HelpTOCNode Title="LocalizedContentTextRepositoryOptions Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedContentTextRepositoryOptions.htm" />
+      <HelpTOCNode Id="406ddfed-9ca4-4bf5-bab9-0e29c59f615d" Title="LocalizedContentTextRepositoryOptions Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedContentTextRepositoryOptions.htm">
+        <HelpTOCNode Title="ConnectionString Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentTextRepositoryOptions.ConnectionString.htm" />
+        <HelpTOCNode Title="DbClient Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedContentTextRepositoryOptions.DbClient.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="ec3373ef-a66f-4a73-a1a9-06f57d5cecf8" Title="LocalizedGroupDataItem Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.htm">
+      <HelpTOCNode Title="LocalizedGroupDataItem Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.htm" />
+      <HelpTOCNode Id="699b510f-6008-4b51-bfcd-1197656b0235" Title="LocalizedGroupDataItem Constructor " Url="html/Overload-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.-ctor.htm">
+        <HelpTOCNode Title="LocalizedGroupDataItem Constructor " Url="html/M-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.-ctor.htm" />
+        <HelpTOCNode Title="LocalizedGroupDataItem Constructor (Object)" Url="html/M-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.-ctor_1.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="da61c174-7aeb-4c0c-be64-dc743e762285" Title="LocalizedGroupDataItem Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.htm">
+        <HelpTOCNode Title="Initialize Method " Url="html/M-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.Initialize.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="0dc16beb-da98-4283-8d08-ca197493bbb3" Title="LocalizedGroupDataItem Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.htm">
+        <HelpTOCNode Title="AuditChangeBy Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.AuditChangeBy.htm" />
+        <HelpTOCNode Title="AuditChangeDate Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.AuditChangeDate.htm" />
+        <HelpTOCNode Title="AuditChangeType Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.AuditChangeType.htm" />
+        <HelpTOCNode Title="Data Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.Data.htm" />
+        <HelpTOCNode Title="Description Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.Description.htm" />
+        <HelpTOCNode Title="GroupKey Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.GroupKey.htm" />
+        <HelpTOCNode Title="Id Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.Id.htm" />
+        <HelpTOCNode Title="Key Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.Key.htm" />
+        <HelpTOCNode Title="Language Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.Language.htm" />
+        <HelpTOCNode Title="Order Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.Order.htm" />
+        <HelpTOCNode Title="Value Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItem.Value.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="9716e934-260c-4e7e-9b91-2fee9ee142ed" Title="LocalizedGroupDataItemDataTablesInput Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemDataTablesInput.htm">
+      <HelpTOCNode Title="LocalizedGroupDataItemDataTablesInput Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemDataTablesInput.htm" />
+      <HelpTOCNode Title="LocalizedGroupDataItemDataTablesInput Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemDataTablesInput.htm" />
+      <HelpTOCNode Id="40804a2a-717f-4003-896a-7378288dbf1b" Title="LocalizedGroupDataItemDataTablesInput Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemDataTablesInput.htm">
+        <HelpTOCNode Title="Id Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItemDataTablesInput.Id.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="2dcda78d-8b28-434a-b7a4-b9e1f26be2f3" Title="LocalizedGroupDataItemRepository Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepository.htm">
+      <HelpTOCNode Title="LocalizedGroupDataItemRepository Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepository.htm" />
+      <HelpTOCNode Title="LocalizedGroupDataItemRepository Constructor " Url="html/M-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepository.-ctor.htm" />
+      <HelpTOCNode Id="e0bf6a71-2296-48cb-9345-0b7b96dff8fc" Title="LocalizedGroupDataItemRepository Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepository.htm">
+        <HelpTOCNode Title="GetDataTableList Method " Url="html/M-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepository.GetDataTableList.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="8fc54ed3-7bbd-479d-aa03-47445514d9a3" Title="LocalizedGroupDataItemRepositoryOptions Class" Url="html/T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepositoryOptions.htm">
+      <HelpTOCNode Title="LocalizedGroupDataItemRepositoryOptions Members" Url="html/AllMembers.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepositoryOptions.htm" />
+      <HelpTOCNode Title="LocalizedGroupDataItemRepositoryOptions Methods" Url="html/Methods.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepositoryOptions.htm" />
+      <HelpTOCNode Id="1e6258c4-c477-4d1b-9b40-ab6b5d8271b4" Title="LocalizedGroupDataItemRepositoryOptions Properties" Url="html/Properties.T-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepositoryOptions.htm">
+        <HelpTOCNode Title="ConnectionString Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepositoryOptions.ConnectionString.htm" />
+        <HelpTOCNode Title="DbClient Property " Url="html/P-Jlw.Data.LocalizedContent.LocalizedGroupDataItemRepositoryOptions.DbClient.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="1e414fc8-7293-4979-99e5-13c47e2186be" Title="Microsoft.Extensions.DependencyInjection Namespace" Url="html/N-Microsoft.Extensions.DependencyInjection.htm">
+    <HelpTOCNode Id="560ee455-193c-4839-ab1e-1414b269060b" Title="LocalizedContentFieldExtensions Class" Url="html/T-Microsoft.Extensions.DependencyInjection.LocalizedContentFieldExtensions.htm">
+      <HelpTOCNode Title="LocalizedContentFieldExtensions Members" Url="html/AllMembers.T-Microsoft.Extensions.DependencyInjection.LocalizedContentFieldExtensions.htm" />
+      <HelpTOCNode Id="7b35080f-9bd6-445b-a479-43c639a0ead3" Title="LocalizedContentFieldExtensions Methods" Url="html/Methods.T-Microsoft.Extensions.DependencyInjection.LocalizedContentFieldExtensions.htm">
+        <HelpTOCNode Title="AddLocalizedContentFieldRepository Method " Url="html/M-Microsoft.Extensions.DependencyInjection.LocalizedContentFieldExtensions.AddLocalizedContentFieldRepository.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="cf5daff0-5f98-488c-8511-89dafcb3ec35" Title="LocalizedContentTextExtensions Class" Url="html/T-Microsoft.Extensions.DependencyInjection.LocalizedContentTextExtensions.htm">
+      <HelpTOCNode Title="LocalizedContentTextExtensions Members" Url="html/AllMembers.T-Microsoft.Extensions.DependencyInjection.LocalizedContentTextExtensions.htm" />
+      <HelpTOCNode Id="513c01ed-4cf4-406b-be54-9c20a11f6490" Title="LocalizedContentTextExtensions Methods" Url="html/Methods.T-Microsoft.Extensions.DependencyInjection.LocalizedContentTextExtensions.htm">
+        <HelpTOCNode Title="AddLocalizedContentTextRepository Method " Url="html/M-Microsoft.Extensions.DependencyInjection.LocalizedContentTextExtensions.AddLocalizedContentTextRepository.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="4d3eed07-4f02-4f0c-95a7-b674a4f78a09" Title="LocalizedGroupDataItemExtensions Class" Url="html/T-Microsoft.Extensions.DependencyInjection.LocalizedGroupDataItemExtensions.htm">
+      <HelpTOCNode Title="LocalizedGroupDataItemExtensions Members" Url="html/AllMembers.T-Microsoft.Extensions.DependencyInjection.LocalizedGroupDataItemExtensions.htm" />
+      <HelpTOCNode Id="9a8ae4d0-d6ef-4621-b6ec-420ae734f95d" Title="LocalizedGroupDataItemExtensions Methods" Url="html/Methods.T-Microsoft.Extensions.DependencyInjection.LocalizedGroupDataItemExtensions.htm">
+        <HelpTOCNode Title="AddLocalizedGroupDataItemRepository Method " Url="html/M-Microsoft.Extensions.DependencyInjection.LocalizedGroupDataItemExtensions.AddLocalizedGroupDataItemRepository.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+</HelpTOC>
