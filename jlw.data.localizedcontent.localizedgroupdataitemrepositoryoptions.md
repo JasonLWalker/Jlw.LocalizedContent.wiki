@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedGroupDataItemRepositoryOptions
 
 Namespace: Jlw.Data.LocalizedContent
@@ -8,7 +12,7 @@ Namespace: Jlw.Data.LocalizedContent
 public class LocalizedGroupDataItemRepositoryOptions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedGroupDataItemRepositoryOptions](./jlw.data.localizedcontent.localizedgroupdataitemrepositoryoptions.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedGroupDataItemRepositoryOptions](./jlw.data.localizedcontent.localizedgroupdataitemrepositoryoptions)
 
 ## Properties
 
@@ -45,3 +49,7 @@ public string ConnectionString { get; set; }
 ```csharp
 public LocalizedGroupDataItemRepositoryOptions()
 ```
+
+---
+
+[`< Back`](./)

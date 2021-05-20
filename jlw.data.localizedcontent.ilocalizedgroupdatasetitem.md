@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # ILocalizedGroupDatasetItem
 
 Namespace: Jlw.Data.LocalizedContent
@@ -105,3 +109,7 @@ public abstract string Data { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+---
+
+[`< Back`](./)

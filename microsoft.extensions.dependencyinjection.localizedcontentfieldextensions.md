@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedContentFieldExtensions
 
 Namespace: Microsoft.Extensions.DependencyInjection
@@ -8,7 +12,7 @@ Namespace: Microsoft.Extensions.DependencyInjection
 public static class LocalizedContentFieldExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentFieldExtensions](./microsoft.extensions.dependencyinjection.localizedcontentfieldextensions.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentFieldExtensions](./microsoft.extensions.dependencyinjection.localizedcontentfieldextensions)
 
 ## Methods
 
@@ -32,3 +36,7 @@ The setup action options used to initialize the repository singleton.
 
 IServiceCollection<br>
 Returns the services service collection to allow for method chaining.
+
+---
+
+[`< Back`](./)

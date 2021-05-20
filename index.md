@@ -2,48 +2,48 @@
 
 ## Jlw.Data.LocalizedContent
 
-[ILocalizedContentField](./jlw.data.localizedcontent.ilocalizedcontentfield.md)
+[ILocalizedContentField](./jlw.data.localizedcontent.ilocalizedcontentfield)
 
-[ILocalizedContentFieldRepository](./jlw.data.localizedcontent.ilocalizedcontentfieldrepository.md)
+[ILocalizedContentFieldRepository](./jlw.data.localizedcontent.ilocalizedcontentfieldrepository)
 
-[ILocalizedContentText](./jlw.data.localizedcontent.ilocalizedcontenttext.md)
+[ILocalizedContentText](./jlw.data.localizedcontent.ilocalizedcontenttext)
 
-[ILocalizedContentTextRepository](./jlw.data.localizedcontent.ilocalizedcontenttextrepository.md)
+[ILocalizedContentTextRepository](./jlw.data.localizedcontent.ilocalizedcontenttextrepository)
 
-[ILocalizedGroupDataItem](./jlw.data.localizedcontent.ilocalizedgroupdataitem.md)
+[ILocalizedGroupDataItem](./jlw.data.localizedcontent.ilocalizedgroupdataitem)
 
-[ILocalizedGroupDataItemRepository](./jlw.data.localizedcontent.ilocalizedgroupdataitemrepository.md)
+[ILocalizedGroupDataItemRepository](./jlw.data.localizedcontent.ilocalizedgroupdataitemrepository)
 
-[ILocalizedGroupDatasetItem](./jlw.data.localizedcontent.ilocalizedgroupdatasetitem.md)
+[ILocalizedGroupDatasetItem](./jlw.data.localizedcontent.ilocalizedgroupdatasetitem)
 
-[LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield.md)
+[LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield)
 
-[LocalizedContentFieldDataTablesInput](./jlw.data.localizedcontent.localizedcontentfielddatatablesinput.md)
+[LocalizedContentFieldDataTablesInput](./jlw.data.localizedcontent.localizedcontentfielddatatablesinput)
 
-[LocalizedContentFieldRepository](./jlw.data.localizedcontent.localizedcontentfieldrepository.md)
+[LocalizedContentFieldRepository](./jlw.data.localizedcontent.localizedcontentfieldrepository)
 
-[LocalizedContentFieldRepositoryOptions](./jlw.data.localizedcontent.localizedcontentfieldrepositoryoptions.md)
+[LocalizedContentFieldRepositoryOptions](./jlw.data.localizedcontent.localizedcontentfieldrepositoryoptions)
 
-[LocalizedContentText](./jlw.data.localizedcontent.localizedcontenttext.md)
+[LocalizedContentText](./jlw.data.localizedcontent.localizedcontenttext)
 
-[LocalizedContentTextDataTablesInput](./jlw.data.localizedcontent.localizedcontenttextdatatablesinput.md)
+[LocalizedContentTextDataTablesInput](./jlw.data.localizedcontent.localizedcontenttextdatatablesinput)
 
-[LocalizedContentTextRepository](./jlw.data.localizedcontent.localizedcontenttextrepository.md)
+[LocalizedContentTextRepository](./jlw.data.localizedcontent.localizedcontenttextrepository)
 
-[LocalizedContentTextRepositoryOptions](./jlw.data.localizedcontent.localizedcontenttextrepositoryoptions.md)
+[LocalizedContentTextRepositoryOptions](./jlw.data.localizedcontent.localizedcontenttextrepositoryoptions)
 
-[LocalizedGroupDataItem](./jlw.data.localizedcontent.localizedgroupdataitem.md)
+[LocalizedGroupDataItem](./jlw.data.localizedcontent.localizedgroupdataitem)
 
-[LocalizedGroupDataItemDataTablesInput](./jlw.data.localizedcontent.localizedgroupdataitemdatatablesinput.md)
+[LocalizedGroupDataItemDataTablesInput](./jlw.data.localizedcontent.localizedgroupdataitemdatatablesinput)
 
-[LocalizedGroupDataItemRepository](./jlw.data.localizedcontent.localizedgroupdataitemrepository.md)
+[LocalizedGroupDataItemRepository](./jlw.data.localizedcontent.localizedgroupdataitemrepository)
 
-[LocalizedGroupDataItemRepositoryOptions](./jlw.data.localizedcontent.localizedgroupdataitemrepositoryoptions.md)
+[LocalizedGroupDataItemRepositoryOptions](./jlw.data.localizedcontent.localizedgroupdataitemrepositoryoptions)
 
 ## Microsoft.Extensions.DependencyInjection
 
-[LocalizedContentFieldExtensions](./microsoft.extensions.dependencyinjection.localizedcontentfieldextensions.md)
+[LocalizedContentFieldExtensions](./microsoft.extensions.dependencyinjection.localizedcontentfieldextensions)
 
-[LocalizedContentTextExtensions](./microsoft.extensions.dependencyinjection.localizedcontenttextextensions.md)
+[LocalizedContentTextExtensions](./microsoft.extensions.dependencyinjection.localizedcontenttextextensions)
 
-[LocalizedGroupDataItemExtensions](./microsoft.extensions.dependencyinjection.localizedgroupdataitemextensions.md)
+[LocalizedGroupDataItemExtensions](./microsoft.extensions.dependencyinjection.localizedgroupdataitemextensions)

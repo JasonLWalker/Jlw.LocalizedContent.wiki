@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedContentFieldRepositoryOptions
 
 Namespace: Jlw.Data.LocalizedContent
@@ -8,7 +12,7 @@ Namespace: Jlw.Data.LocalizedContent
 public class LocalizedContentFieldRepositoryOptions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentFieldRepositoryOptions](./jlw.data.localizedcontent.localizedcontentfieldrepositoryoptions.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentFieldRepositoryOptions](./jlw.data.localizedcontent.localizedcontentfieldrepositoryoptions)
 
 ## Properties
 
@@ -45,3 +49,7 @@ public string ConnectionString { get; set; }
 ```csharp
 public LocalizedContentFieldRepositoryOptions()
 ```
+
+---
+
+[`< Back`](./)

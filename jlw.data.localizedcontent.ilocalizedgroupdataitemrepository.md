@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # ILocalizedGroupDataItemRepository
 
 Namespace: Jlw.Data.LocalizedContent
@@ -22,8 +26,12 @@ object GetDataTableList(LocalizedGroupDataItemDataTablesInput o)
 
 #### Parameters
 
-`o` [LocalizedGroupDataItemDataTablesInput](./jlw.data.localizedcontent.localizedgroupdataitemdatatablesinput.md)<br>
+`o` [LocalizedGroupDataItemDataTablesInput](./jlw.data.localizedcontent.localizedgroupdataitemdatatablesinput)<br>
 
 #### Returns
 
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+---
+
+[`< Back`](./)

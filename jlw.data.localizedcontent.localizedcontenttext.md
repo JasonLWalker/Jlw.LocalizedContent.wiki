@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedContentText
 
 Namespace: Jlw.Data.LocalizedContent
@@ -8,8 +12,8 @@ Class to encapsulate a row from the [LocalizedContentText] database table
 public class LocalizedContentText : ILocalizedContentText
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentText](./jlw.data.localizedcontent.localizedcontenttext.md)<br>
-Implements [ILocalizedContentText](./jlw.data.localizedcontent.ilocalizedcontenttext.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentText](./jlw.data.localizedcontent.localizedcontenttext)<br>
+Implements [ILocalizedContentText](./jlw.data.localizedcontent.ilocalizedcontenttext)
 
 ## Properties
 
@@ -132,3 +136,7 @@ public void Initialize(object o)
 #### Parameters
 
 `o` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+---
+
+[`< Back`](./)

@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedGroupDataItemRepository
 
 Namespace: Jlw.Data.LocalizedContent
@@ -8,8 +12,8 @@ Namespace: Jlw.Data.LocalizedContent
 public class LocalizedGroupDataItemRepository : Jlw.Utilities.Data.DbUtility.ModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=0.1.7810.21078, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=0.1.7810.21078, Culture=neutral, PublicKeyToken=null]], Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=0.1.7810.21078, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=0.1.7810.21078, Culture=neutral, PublicKeyToken=null]], ILocalizedGroupDataItemRepository
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ModularDataRepositoryBase&lt;ILocalizedGroupDataItem, LocalizedGroupDataItem&gt; → [LocalizedGroupDataItemRepository](./jlw.data.localizedcontent.localizedgroupdataitemrepository.md)<br>
-Implements IModularDataRepositoryBase&lt;ILocalizedGroupDataItem, LocalizedGroupDataItem&gt;, [ILocalizedGroupDataItemRepository](./jlw.data.localizedcontent.ilocalizedgroupdataitemrepository.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ModularDataRepositoryBase&lt;ILocalizedGroupDataItem, LocalizedGroupDataItem&gt; → [LocalizedGroupDataItemRepository](./jlw.data.localizedcontent.localizedgroupdataitemrepository)<br>
+Implements IModularDataRepositoryBase&lt;ILocalizedGroupDataItem, LocalizedGroupDataItem&gt;, [ILocalizedGroupDataItemRepository](./jlw.data.localizedcontent.ilocalizedgroupdataitemrepository)
 
 ## Constructors
 
@@ -39,7 +43,7 @@ protected IEnumerable<KeyValuePair<string, object>> GetParamsForSql(ILocalizedGr
 
 #### Parameters
 
-`o` [ILocalizedGroupDataItem](./jlw.data.localizedcontent.ilocalizedgroupdataitem.md)<br>
+`o` [ILocalizedGroupDataItem](./jlw.data.localizedcontent.ilocalizedgroupdataitem)<br>
 
 `sSql` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
@@ -57,8 +61,12 @@ public object GetDataTableList(LocalizedGroupDataItemDataTablesInput o)
 
 #### Parameters
 
-`o` [LocalizedGroupDataItemDataTablesInput](./jlw.data.localizedcontent.localizedgroupdataitemdatatablesinput.md)<br>
+`o` [LocalizedGroupDataItemDataTablesInput](./jlw.data.localizedcontent.localizedgroupdataitemdatatablesinput)<br>
 
 #### Returns
 
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+---
+
+[`< Back`](./)

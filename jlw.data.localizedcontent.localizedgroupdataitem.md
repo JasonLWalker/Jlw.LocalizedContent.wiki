@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedGroupDataItem
 
 Namespace: Jlw.Data.LocalizedContent
@@ -8,8 +12,8 @@ Class to encapsulate a row from the [LocalizedGroupDataItems] database table
 public class LocalizedGroupDataItem : ILocalizedGroupDataItem
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedGroupDataItem](./jlw.data.localizedcontent.localizedgroupdataitem.md)<br>
-Implements [ILocalizedGroupDataItem](./jlw.data.localizedcontent.ilocalizedgroupdataitem.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedGroupDataItem](./jlw.data.localizedcontent.localizedgroupdataitem)<br>
+Implements [ILocalizedGroupDataItem](./jlw.data.localizedcontent.ilocalizedgroupdataitem)
 
 ## Properties
 
@@ -180,3 +184,7 @@ public void Initialize(object o)
 #### Parameters
 
 `o` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+---
+
+[`< Back`](./)

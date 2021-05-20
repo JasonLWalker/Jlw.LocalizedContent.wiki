@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedContentTextExtensions
 
 Namespace: Microsoft.Extensions.DependencyInjection
@@ -8,13 +12,13 @@ Namespace: Microsoft.Extensions.DependencyInjection
 public static class LocalizedContentTextExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentTextExtensions](./microsoft.extensions.dependencyinjection.localizedcontenttextextensions.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentTextExtensions](./microsoft.extensions.dependencyinjection.localizedcontenttextextensions)
 
 ## Methods
 
 ### **AddLocalizedContentTextRepository(IServiceCollection, Action&lt;LocalizedContentTextRepositoryOptions&gt;)**
 
-Adds the [LocalizedContentTextRepository](./jlw.data.localizedcontent.localizedcontenttextrepository.md) to the service collection as a singleton instance.
+Adds the [LocalizedContentTextRepository](./jlw.data.localizedcontent.localizedcontenttextrepository) to the service collection as a singleton instance.
 
 ```csharp
 public static IServiceCollection AddLocalizedContentTextRepository(IServiceCollection services, Action<LocalizedContentTextRepositoryOptions> setupAction)
@@ -32,3 +36,7 @@ The setup action options used to initialize the repository singleton.
 
 IServiceCollection<br>
 Returns the services service collection to allow for method chaining.
+
+---
+
+[`< Back`](./)

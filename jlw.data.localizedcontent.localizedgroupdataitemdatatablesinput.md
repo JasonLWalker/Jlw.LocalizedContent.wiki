@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedGroupDataItemDataTablesInput
 
 Namespace: Jlw.Data.LocalizedContent
@@ -8,7 +12,7 @@ Namespace: Jlw.Data.LocalizedContent
 public class LocalizedGroupDataItemDataTablesInput : Jlw.Utilities.Data.DataTables.DataTablesInput, Jlw.Utilities.Data.DataTables.IDataTablesInput
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → DataTablesInput → [LocalizedGroupDataItemDataTablesInput](./jlw.data.localizedcontent.localizedgroupdataitemdatatablesinput.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → DataTablesInput → [LocalizedGroupDataItemDataTablesInput](./jlw.data.localizedcontent.localizedgroupdataitemdatatablesinput)<br>
 Implements IDataTablesInput
 
 ## Properties
@@ -106,3 +110,7 @@ public IEnumerable<DataTablesInputColumn> columns { get; set; }
 ```csharp
 public LocalizedGroupDataItemDataTablesInput()
 ```
+
+---
+
+[`< Back`](./)

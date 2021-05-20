@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # ILocalizedContentText
 
 Namespace: Jlw.Data.LocalizedContent
@@ -95,3 +99,7 @@ public abstract DateTime AuditChangeDate { get; }
 #### Property Value
 
 [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
+---
+
+[`< Back`](./)

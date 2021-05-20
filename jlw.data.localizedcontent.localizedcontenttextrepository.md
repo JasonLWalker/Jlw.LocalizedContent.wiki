@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedContentTextRepository
 
 Namespace: Jlw.Data.LocalizedContent
@@ -8,8 +12,8 @@ Namespace: Jlw.Data.LocalizedContent
 public class LocalizedContentTextRepository : Jlw.Utilities.Data.DbUtility.ModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentText, Jlw.Data.LocalizedContent, Version=0.1.7810.21078, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentText, Jlw.Data.LocalizedContent, Version=0.1.7810.21078, Culture=neutral, PublicKeyToken=null]], Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentText, Jlw.Data.LocalizedContent, Version=0.1.7810.21078, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentText, Jlw.Data.LocalizedContent, Version=0.1.7810.21078, Culture=neutral, PublicKeyToken=null]], ILocalizedContentTextRepository
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ModularDataRepositoryBase&lt;ILocalizedContentText, LocalizedContentText&gt; → [LocalizedContentTextRepository](./jlw.data.localizedcontent.localizedcontenttextrepository.md)<br>
-Implements IModularDataRepositoryBase&lt;ILocalizedContentText, LocalizedContentText&gt;, [ILocalizedContentTextRepository](./jlw.data.localizedcontent.ilocalizedcontenttextrepository.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ModularDataRepositoryBase&lt;ILocalizedContentText, LocalizedContentText&gt; → [LocalizedContentTextRepository](./jlw.data.localizedcontent.localizedcontenttextrepository)<br>
+Implements IModularDataRepositoryBase&lt;ILocalizedContentText, LocalizedContentText&gt;, [ILocalizedContentTextRepository](./jlw.data.localizedcontent.ilocalizedcontenttextrepository)
 
 ## Constructors
 
@@ -39,7 +43,7 @@ protected IEnumerable<KeyValuePair<string, object>> GetParamsForSql(ILocalizedCo
 
 #### Parameters
 
-`o` [ILocalizedContentText](./jlw.data.localizedcontent.ilocalizedcontenttext.md)<br>
+`o` [ILocalizedContentText](./jlw.data.localizedcontent.ilocalizedcontenttext)<br>
 
 `sSql` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
@@ -57,8 +61,12 @@ public object GetDataTableList(LocalizedContentTextDataTablesInput o)
 
 #### Parameters
 
-`o` [LocalizedContentTextDataTablesInput](./jlw.data.localizedcontent.localizedcontenttextdatatablesinput.md)<br>
+`o` [LocalizedContentTextDataTablesInput](./jlw.data.localizedcontent.localizedcontenttextdatatablesinput)<br>
 
 #### Returns
 
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+---
+
+[`< Back`](./)

@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # ILocalizedContentFieldRepository
 
 Namespace: Jlw.Data.LocalizedContent
@@ -22,8 +26,12 @@ object GetDataTableList(LocalizedContentFieldDataTablesInput o)
 
 #### Parameters
 
-`o` [LocalizedContentFieldDataTablesInput](./jlw.data.localizedcontent.localizedcontentfielddatatablesinput.md)<br>
+`o` [LocalizedContentFieldDataTablesInput](./jlw.data.localizedcontent.localizedcontentfielddatatablesinput)<br>
 
 #### Returns
 
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+---
+
+[`< Back`](./)

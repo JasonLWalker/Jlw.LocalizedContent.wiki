@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedContentField
 
 Namespace: Jlw.Data.LocalizedContent
@@ -9,8 +13,8 @@ Class to encapsulate a row from the [LocalizedContentFields] database table.
 public class LocalizedContentField : ILocalizedContentField
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield.md)<br>
-Implements [ILocalizedContentField](./jlw.data.localizedcontent.ilocalizedcontentfield.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield)<br>
+Implements [ILocalizedContentField](./jlw.data.localizedcontent.ilocalizedcontentfield)
 
 ## Properties
 
@@ -198,7 +202,7 @@ public int Order { get; protected set; }
 
 ### **LocalizedContentField()**
 
-Initializes a new instance of the [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield.md) class. Members are set to their default values.
+Initializes a new instance of the [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield) class. Members are set to their default values.
 
 ```csharp
 public LocalizedContentField()
@@ -206,7 +210,7 @@ public LocalizedContentField()
 
 ### **LocalizedContentField(Object)**
 
-Initializes a new instance of the [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield.md) class.
+Initializes a new instance of the [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield) class.
 
 ```csharp
 public LocalizedContentField(object o)
@@ -221,7 +225,7 @@ Object used to initialize the class members.
 
 ### **Initialize(Object)**
 
-Initializes and sets the properties of the [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield.md) class.
+Initializes and sets the properties of the [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield) class.
 
 ```csharp
 public void Initialize(object o)
@@ -231,3 +235,7 @@ public void Initialize(object o)
 
 `o` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
 Object used to initialize the class members.
+
+---
+
+[`< Back`](./)

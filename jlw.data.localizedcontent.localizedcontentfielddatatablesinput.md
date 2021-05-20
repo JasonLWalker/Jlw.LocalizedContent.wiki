@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedContentFieldDataTablesInput
 
 Namespace: Jlw.Data.LocalizedContent
@@ -8,7 +12,7 @@ Namespace: Jlw.Data.LocalizedContent
 public class LocalizedContentFieldDataTablesInput : Jlw.Utilities.Data.DataTables.DataTablesInput, Jlw.Utilities.Data.DataTables.IDataTablesInput
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → DataTablesInput → [LocalizedContentFieldDataTablesInput](./jlw.data.localizedcontent.localizedcontentfielddatatablesinput.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → DataTablesInput → [LocalizedContentFieldDataTablesInput](./jlw.data.localizedcontent.localizedcontentfielddatatablesinput)<br>
 Implements IDataTablesInput
 
 ## Properties
@@ -154,3 +158,7 @@ public IEnumerable<DataTablesInputColumn> columns { get; set; }
 ```csharp
 public LocalizedContentFieldDataTablesInput()
 ```
+
+---
+
+[`< Back`](./)

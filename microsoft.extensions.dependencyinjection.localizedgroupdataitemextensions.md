@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # LocalizedGroupDataItemExtensions
 
 Namespace: Microsoft.Extensions.DependencyInjection
@@ -8,7 +12,7 @@ Namespace: Microsoft.Extensions.DependencyInjection
 public static class LocalizedGroupDataItemExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedGroupDataItemExtensions](./microsoft.extensions.dependencyinjection.localizedgroupdataitemextensions.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [LocalizedGroupDataItemExtensions](./microsoft.extensions.dependencyinjection.localizedgroupdataitemextensions)
 
 ## Methods
 
@@ -29,3 +33,7 @@ public static IServiceCollection AddLocalizedGroupDataItemRepository(IServiceCol
 #### Returns
 
 IServiceCollection<br>
+
+---
+
+[`< Back`](./)

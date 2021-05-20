@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # ILocalizedContentField
 
 Namespace: Jlw.Data.LocalizedContent
@@ -189,3 +193,7 @@ public abstract int Order { get; }
 #### Property Value
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+
+---
+
+[`< Back`](./)
