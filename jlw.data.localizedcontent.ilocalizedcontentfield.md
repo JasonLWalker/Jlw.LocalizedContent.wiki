@@ -182,6 +182,18 @@ public abstract DateTime AuditChangeDate { get; }
 
 [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
 
+### **GroupFilter**
+
+
+
+```csharp
+public abstract string GroupFilter { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
 ### **Order**
 
 
