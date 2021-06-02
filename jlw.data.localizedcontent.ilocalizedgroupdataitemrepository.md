@@ -9,7 +9,7 @@ Namespace: Jlw.Data.LocalizedContent
 
 
 ```csharp
-public interface ILocalizedGroupDataItemRepository : Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=1.0.7823.29704, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=1.0.7823.29704, Culture=neutral, PublicKeyToken=null]]
+public interface ILocalizedGroupDataItemRepository : Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=1.0.7823.30637, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=1.0.7823.30637, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Implements IModularDataRepositoryBase&lt;ILocalizedGroupDataItem, LocalizedGroupDataItem&gt;
