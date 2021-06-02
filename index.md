@@ -16,6 +16,16 @@
 
 [ILocalizedGroupDatasetItem](./jlw.data.localizedcontent.ilocalizedgroupdatasetitem)
 
+[IWizardContent](./jlw.data.localizedcontent.iwizardcontent)
+
+[IWizardContentField](./jlw.data.localizedcontent.iwizardcontentfield)
+
+[IWizardFactory](./jlw.data.localizedcontent.iwizardfactory)
+
+[IWizardFactoryRepository](./jlw.data.localizedcontent.iwizardfactoryrepository)
+
+[IWizardModelBase](./jlw.data.localizedcontent.iwizardmodelbase)
+
 [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield)
 
 [LocalizedContentFieldDataTablesInput](./jlw.data.localizedcontent.localizedcontentfielddatatablesinput)
@@ -39,6 +49,18 @@
 [LocalizedGroupDataItemRepository](./jlw.data.localizedcontent.localizedgroupdataitemrepository)
 
 [LocalizedGroupDataItemRepositoryOptions](./jlw.data.localizedcontent.localizedgroupdataitemrepositoryoptions)
+
+[WizardButtonData](./jlw.data.localizedcontent.wizardbuttondata)
+
+[WizardContent](./jlw.data.localizedcontent.wizardcontent)
+
+[WizardContentField](./jlw.data.localizedcontent.wizardcontentfield)
+
+[WizardFactory](./jlw.data.localizedcontent.wizardfactory)
+
+[WizardFactoryRepository](./jlw.data.localizedcontent.wizardfactoryrepository)
+
+[WizardFormData](./jlw.data.localizedcontent.wizardformdata)
 
 ## Microsoft.Extensions.DependencyInjection
 
