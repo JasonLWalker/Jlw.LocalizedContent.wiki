@@ -65,6 +65,18 @@ public string Body { get; set; }
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
+### **FieldData**
+
+
+
+```csharp
+public object FieldData { get; set; }
+```
+
+#### Property Value
+
+[Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
 ### **Buttons**
 
 
