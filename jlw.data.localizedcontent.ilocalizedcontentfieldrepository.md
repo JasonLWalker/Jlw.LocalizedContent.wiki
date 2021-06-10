@@ -9,7 +9,7 @@ Namespace: Jlw.Data.LocalizedContent
 
 
 ```csharp
-public interface ILocalizedContentFieldRepository : Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentField, Jlw.Data.LocalizedContent, Version=1.0.7824.25180, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentField, Jlw.Data.LocalizedContent, Version=1.0.7824.25180, Culture=neutral, PublicKeyToken=null]]
+public interface ILocalizedContentFieldRepository : Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7831.29451, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7831.29451, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Implements IModularDataRepositoryBase&lt;ILocalizedContentField, LocalizedContentField&gt;
