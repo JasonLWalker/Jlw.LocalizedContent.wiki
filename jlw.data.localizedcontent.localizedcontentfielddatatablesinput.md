@@ -6,7 +6,8 @@
 
 Namespace: Jlw.Data.LocalizedContent
 
-
+Class LocalizedContentFieldDataTablesInput.
+ Implements the Jlw.Utilities.Data.DataTables.DataTablesInput
 
 ```csharp
 public class LocalizedContentFieldDataTablesInput : Jlw.Utilities.Data.DataTables.DataTablesInput, Jlw.Utilities.Data.DataTables.IDataTablesInput
@@ -19,7 +20,7 @@ Implements IDataTablesInput
 
 ### **Id**
 
-
+Gets or sets the identifier.
 
 ```csharp
 public long Id { get; set; }
@@ -28,10 +29,11 @@ public long Id { get; set; }
 #### Property Value
 
 [Int64](https://docs.microsoft.com/en-us/dotnet/api/system.int64)<br>
+The identifier.
 
 ### **FieldType**
 
-
+Gets or sets the type of the field.
 
 ```csharp
 public string FieldType { get; set; }
@@ -40,10 +42,11 @@ public string FieldType { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The type of the field.
 
 ### **FieldKey**
 
-
+Gets or sets the field key.
 
 ```csharp
 public string FieldKey { get; set; }
@@ -52,10 +55,11 @@ public string FieldKey { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The field key.
 
 ### **GroupKey**
 
-
+Gets or sets the group key.
 
 ```csharp
 public string GroupKey { get; set; }
@@ -64,10 +68,11 @@ public string GroupKey { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The group key.
 
 ### **ParentKey**
 
-
+Gets or sets the parent key.
 
 ```csharp
 public string ParentKey { get; set; }
@@ -76,10 +81,11 @@ public string ParentKey { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The parent key.
 
 ### **GroupFilter**
 
-
+Gets or sets the group filter.
 
 ```csharp
 public string GroupFilter { get; set; }
@@ -88,6 +94,7 @@ public string GroupFilter { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The group filter.
 
 ### **draw**
 

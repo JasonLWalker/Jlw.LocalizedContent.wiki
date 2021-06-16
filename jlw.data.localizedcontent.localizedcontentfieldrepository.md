@@ -6,10 +6,12 @@
 
 Namespace: Jlw.Data.LocalizedContent
 
-
+Class LocalizedContentFieldRepository.
+ Implements the Jlw.Utilities.Data.DbUtility.ModularDataRepositoryBase{Jlw.Data.LocalizedContent.ILocalizedContentField, Jlw.Data.LocalizedContent.LocalizedContentField}
+ Implements the [ILocalizedContentFieldRepository](./jlw.data.localizedcontent.ilocalizedcontentfieldrepository)
 
 ```csharp
-public class LocalizedContentFieldRepository : Jlw.Utilities.Data.DbUtility.ModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7832.36996, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7832.36996, Culture=neutral, PublicKeyToken=null]], Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7832.36996, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7832.36996, Culture=neutral, PublicKeyToken=null]], ILocalizedContentFieldRepository
+public class LocalizedContentFieldRepository : Jlw.Utilities.Data.DbUtility.ModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7837.28929, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7837.28929, Culture=neutral, PublicKeyToken=null]], Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7837.28929, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentField, Jlw.Data.LocalizedContent, Version=1.1.7837.28929, Culture=neutral, PublicKeyToken=null]], ILocalizedContentFieldRepository
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ModularDataRepositoryBase&lt;ILocalizedContentField, LocalizedContentField&gt; → [LocalizedContentFieldRepository](./jlw.data.localizedcontent.localizedcontentfieldrepository)<br>
@@ -19,7 +21,7 @@ Implements IModularDataRepositoryBase&lt;ILocalizedContentField, LocalizedConten
 
 ### **LocalizedContentFieldRepository(IModularDbClient, String)**
 
-
+Initializes a new instance of the [LocalizedContentFieldRepository](./jlw.data.localizedcontent.localizedcontentfieldrepository) class.
 
 ```csharp
 public LocalizedContentFieldRepository(IModularDbClient dbClient, string connString)
@@ -28,14 +30,16 @@ public LocalizedContentFieldRepository(IModularDbClient dbClient, string connStr
 #### Parameters
 
 `dbClient` IModularDbClient<br>
+The database client.
 
 `connString` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The connection string.
 
 ## Methods
 
 ### **GetParamsForSql(ILocalizedContentField, String)**
 
-
+Gets the parameters for SQL.
 
 ```csharp
 protected IEnumerable<KeyValuePair<string, object>> GetParamsForSql(ILocalizedContentField o, string sSql)
@@ -44,12 +48,20 @@ protected IEnumerable<KeyValuePair<string, object>> GetParamsForSql(ILocalizedCo
 #### Parameters
 
 `o` [ILocalizedContentField](./jlw.data.localizedcontent.ilocalizedcontentfield)<br>
+The o.
 
 `sSql` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The s SQL.
 
 #### Returns
 
 [IEnumerable&lt;KeyValuePair&lt;String, Object&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+IEnumerable<KeyValuePair<System.String, System.Object>>.
+
+#### Exceptions
+
+[NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/system.notimplementedexception)<br>
+The method {typename}.{m.Name}({DataUtility.GetTypeArgs(m.GetParameters().Select(p => p.ParameterType).ToArray())}) is not implemented at this time.
 
 ### **GetDataTableList(LocalizedContentFieldDataTablesInput)**
 

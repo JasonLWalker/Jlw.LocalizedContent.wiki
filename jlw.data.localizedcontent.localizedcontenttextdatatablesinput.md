@@ -6,7 +6,8 @@
 
 Namespace: Jlw.Data.LocalizedContent
 
-
+Class LocalizedContentTextDataTablesInput.
+ Implements the Jlw.Utilities.Data.DataTables.DataTablesInput
 
 ```csharp
 public class LocalizedContentTextDataTablesInput : Jlw.Utilities.Data.DataTables.DataTablesInput, Jlw.Utilities.Data.DataTables.IDataTablesInput
@@ -19,7 +20,7 @@ Implements IDataTablesInput
 
 ### **GroupKey**
 
-
+Gets or sets the group key.
 
 ```csharp
 public string GroupKey { get; set; }
@@ -28,10 +29,11 @@ public string GroupKey { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The group key.
 
 ### **FieldKey**
 
-
+Gets or sets the field key.
 
 ```csharp
 public string FieldKey { get; set; }
@@ -40,10 +42,11 @@ public string FieldKey { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The field key.
 
 ### **Language**
 
-
+Gets or sets the language.
 
 ```csharp
 public string Language { get; set; }
@@ -52,6 +55,7 @@ public string Language { get; set; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The language.
 
 ### **draw**
 

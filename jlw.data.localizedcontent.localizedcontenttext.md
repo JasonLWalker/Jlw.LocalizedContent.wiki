@@ -113,7 +113,7 @@ public LocalizedContentText()
 
 ### **LocalizedContentText(Object)**
 
-
+Initializes a new instance of the [LocalizedContentText](./jlw.data.localizedcontent.localizedcontenttext) class.
 
 ```csharp
 public LocalizedContentText(object o)
@@ -122,12 +122,13 @@ public LocalizedContentText(object o)
 #### Parameters
 
 `o` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+The o.
 
 ## Methods
 
 ### **Initialize(Object)**
 
-
+Initializes the specified o.
 
 ```csharp
 public void Initialize(object o)
@@ -136,6 +137,7 @@ public void Initialize(object o)
 #### Parameters
 
 `o` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+The o.
 
 ---
 

@@ -6,7 +6,7 @@
 
 Namespace: Jlw.Data.LocalizedContent
 
-
+Interface IWizardModelBase
 
 ```csharp
 public interface IWizardModelBase
@@ -16,7 +16,7 @@ public interface IWizardModelBase
 
 ### **Section**
 
-
+Gets or sets the section.
 
 ```csharp
 public abstract int Section { get; set; }
@@ -25,10 +25,11 @@ public abstract int Section { get; set; }
 #### Property Value
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+The section.
 
 ### **Step**
 
-
+Gets or sets the step.
 
 ```csharp
 public abstract int Step { get; set; }
@@ -37,6 +38,7 @@ public abstract int Step { get; set; }
 #### Property Value
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+The step.
 
 ---
 

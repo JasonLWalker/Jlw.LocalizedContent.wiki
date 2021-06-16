@@ -6,7 +6,8 @@
 
 Namespace: Jlw.Data.LocalizedContent
 
-
+Class WizardContent.
+ Implements the [IWizardContent](./jlw.data.localizedcontent.iwizardcontent)
 
 ```csharp
 public class WizardContent : IWizardContent
@@ -105,7 +106,7 @@ public IEnumerable<WizardFormData> Forms { get; set; }
 
 ### **WizardContent(IEnumerable&lt;IWizardContentField&gt;, Object)**
 
-
+Initializes a new instance of the [WizardContent](./jlw.data.localizedcontent.wizardcontent) class.
 
 ```csharp
 public WizardContent(IEnumerable<IWizardContentField> fieldData, object formData)
@@ -114,8 +115,10 @@ public WizardContent(IEnumerable<IWizardContentField> fieldData, object formData
 #### Parameters
 
 `fieldData` [IEnumerable&lt;IWizardContentField&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+The field data.
 
 `formData` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+The form data.
 
 ---
 

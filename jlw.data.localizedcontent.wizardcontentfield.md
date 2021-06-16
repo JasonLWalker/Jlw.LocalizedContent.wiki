@@ -6,7 +6,9 @@
 
 Namespace: Jlw.Data.LocalizedContent
 
-
+Class WizardContentField.
+ Implements the [LocalizedContentField](./jlw.data.localizedcontent.localizedcontentfield)
+ Implements the [IWizardContentField](./jlw.data.localizedcontent.iwizardcontentfield)
 
 ```csharp
 public class WizardContentField : LocalizedContentField, ILocalizedContentField, IWizardContentField
@@ -259,7 +261,7 @@ public void Initialize(object o)
 
 ### **SetDisabledFlag(Boolean)**
 
-
+Sets the disabled flag.
 
 ```csharp
 public void SetDisabledFlag(bool isDisabled)
@@ -268,10 +270,11 @@ public void SetDisabledFlag(bool isDisabled)
 #### Parameters
 
 `isDisabled` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+if set to true [is disabled].
 
 ### **GetFieldData()**
 
-
+Gets the field data.
 
 ```csharp
 public JToken GetFieldData()
@@ -280,6 +283,7 @@ public JToken GetFieldData()
 #### Returns
 
 JToken<br>
+JToken.
 
 ---
 

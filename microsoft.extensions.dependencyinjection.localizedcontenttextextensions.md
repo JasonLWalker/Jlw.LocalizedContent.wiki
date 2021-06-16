@@ -6,7 +6,7 @@
 
 Namespace: Microsoft.Extensions.DependencyInjection
 
-
+Class LocalizedContentTextExtensions.
 
 ```csharp
 public static class LocalizedContentTextExtensions

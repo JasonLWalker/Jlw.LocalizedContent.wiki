@@ -6,7 +6,8 @@
 
 Namespace: Jlw.Data.LocalizedContent
 
-
+Class WizardFormData.
+ Implements the [WizardContentField](./jlw.data.localizedcontent.wizardcontentfield)
 
 ```csharp
 public class WizardFormData : WizardContentField, ILocalizedContentField, IWizardContentField
@@ -19,7 +20,7 @@ Implements [ILocalizedContentField](./jlw.data.localizedcontent.ilocalizedconten
 
 ### **UseCardLayout**
 
-
+Gets or sets a value indicating whether [use card layout].
 
 ```csharp
 public bool UseCardLayout { get; set; }
@@ -28,10 +29,11 @@ public bool UseCardLayout { get; set; }
 #### Property Value
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+true if [use card layout]; otherwise, false.
 
 ### **EditButton**
 
-
+Gets or sets the edit button.
 
 ```csharp
 public WizardButtonData EditButton { get; set; }
@@ -40,10 +42,11 @@ public WizardButtonData EditButton { get; set; }
 #### Property Value
 
 [WizardButtonData](./jlw.data.localizedcontent.wizardbuttondata)<br>
+The edit button.
 
 ### **Fields**
 
-
+Gets or sets the fields.
 
 ```csharp
 public IEnumerable<JToken> Fields { get; set; }
@@ -52,6 +55,7 @@ public IEnumerable<JToken> Fields { get; set; }
 #### Property Value
 
 [IEnumerable&lt;JToken&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+The fields.
 
 ### **Label**
 
@@ -261,7 +265,7 @@ public int Order { get; protected set; }
 
 ### **WizardFormData(String, IEnumerable&lt;WizardContentField&gt;, WizardButtonData)**
 
-
+Initializes a new instance of the [WizardFormData](./jlw.data.localizedcontent.wizardformdata) class.
 
 ```csharp
 public WizardFormData(string formKey, IEnumerable<WizardContentField> fieldData, WizardButtonData editButton)
@@ -270,10 +274,13 @@ public WizardFormData(string formKey, IEnumerable<WizardContentField> fieldData,
 #### Parameters
 
 `formKey` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The form key.
 
 `fieldData` [IEnumerable&lt;WizardContentField&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+The field data.
 
 `editButton` [WizardButtonData](./jlw.data.localizedcontent.wizardbuttondata)<br>
+The edit button.
 
 ---
 

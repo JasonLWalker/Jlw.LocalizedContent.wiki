@@ -16,7 +16,7 @@ public interface ILocalizedContentText
 
 ### **GroupKey**
 
-
+Gets the group key.
 
 ```csharp
 public abstract string GroupKey { get; }
@@ -25,10 +25,11 @@ public abstract string GroupKey { get; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The group key.
 
 ### **FieldKey**
 
-
+Gets the field key.
 
 ```csharp
 public abstract string FieldKey { get; }
@@ -37,10 +38,11 @@ public abstract string FieldKey { get; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The field key.
 
 ### **Language**
 
-
+Gets the language.
 
 ```csharp
 public abstract string Language { get; }
@@ -49,10 +51,11 @@ public abstract string Language { get; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The language.
 
 ### **Text**
 
-
+Gets the text.
 
 ```csharp
 public abstract string Text { get; }
@@ -61,6 +64,7 @@ public abstract string Text { get; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The text.
 
 ### **AuditChangeType**
 
@@ -87,6 +91,7 @@ public abstract string AuditChangeBy { get; }
 #### Property Value
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The audit change by.
 
 ### **AuditChangeDate**
 
@@ -99,6 +104,7 @@ public abstract DateTime AuditChangeDate { get; }
 #### Property Value
 
 [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+The audit change date.
 
 ---
 

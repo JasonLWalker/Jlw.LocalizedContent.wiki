@@ -6,7 +6,8 @@
 
 Namespace: Jlw.Data.LocalizedContent
 
-
+Class LocalizedGroupDataItemDataTablesInput.
+ Implements the Jlw.Utilities.Data.DataTables.DataTablesInput
 
 ```csharp
 public class LocalizedGroupDataItemDataTablesInput : Jlw.Utilities.Data.DataTables.DataTablesInput, Jlw.Utilities.Data.DataTables.IDataTablesInput
@@ -19,7 +20,7 @@ Implements IDataTablesInput
 
 ### **Id**
 
-
+Gets or sets the identifier.
 
 ```csharp
 public long Id { get; set; }
@@ -28,6 +29,7 @@ public long Id { get; set; }
 #### Property Value
 
 [Int64](https://docs.microsoft.com/en-us/dotnet/api/system.int64)<br>
+The identifier.
 
 ### **draw**
 
