@@ -10,7 +10,7 @@ Interface ILocalizedContentTextRepository
  Implements the Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase{Jlw.Data.LocalizedContent.ILocalizedContentText, Jlw.Data.LocalizedContent.LocalizedContentText}
 
 ```csharp
-public interface ILocalizedContentTextRepository : Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentText, Jlw.Data.LocalizedContent, Version=1.1.7837.28929, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentText, Jlw.Data.LocalizedContent, Version=1.1.7837.28929, Culture=neutral, PublicKeyToken=null]]
+public interface ILocalizedContentTextRepository : Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedContentText, Jlw.Data.LocalizedContent, Version=1.1.7842.8169, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedContentText, Jlw.Data.LocalizedContent, Version=1.1.7842.8169, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Implements IModularDataRepositoryBase&lt;ILocalizedContentText, LocalizedContentText&gt;

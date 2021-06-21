@@ -57,6 +57,18 @@ public string Language { get; set; }
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 The language.
 
+### **GroupFilter**
+
+
+
+```csharp
+public string GroupFilter { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
 ### **draw**
 
 
