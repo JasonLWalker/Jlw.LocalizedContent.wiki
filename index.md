@@ -18,6 +18,8 @@
 
 [IWizardContent](./jlw.data.localizedcontent.iwizardcontent)
 
+[IWizardContentEmail](./jlw.data.localizedcontent.iwizardcontentemail)
+
 [IWizardContentField](./jlw.data.localizedcontent.iwizardcontentfield)
 
 [IWizardFactory](./jlw.data.localizedcontent.iwizardfactory)
@@ -53,6 +55,8 @@
 [WizardButtonData](./jlw.data.localizedcontent.wizardbuttondata)
 
 [WizardContent](./jlw.data.localizedcontent.wizardcontent)
+
+[WizardContentEmail](./jlw.data.localizedcontent.wizardcontentemail)
 
 [WizardContentField](./jlw.data.localizedcontent.wizardcontentfield)
 

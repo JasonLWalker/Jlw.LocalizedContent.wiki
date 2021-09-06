@@ -66,6 +66,26 @@ public IWizardContent CreateWizardContent(string groupKey, object formData)
 
 [IWizardContent](./jlw.data.localizedcontent.iwizardcontent)<br>
 
+### **CreateWizardContentEmail(String, String, Object)**
+
+
+
+```csharp
+public WizardContentEmail CreateWizardContentEmail(string groupKey, string parentKey, object formData)
+```
+
+#### Parameters
+
+`groupKey` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+`parentKey` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+`formData` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+#### Returns
+
+[WizardContentEmail](./jlw.data.localizedcontent.wizardcontentemail)<br>
+
 ### **AddEmbeddedForm(String, IWizardContent, IEnumerable&lt;WizardContentField&gt;, Boolean, Boolean)**
 
 Adds the embedded form.
