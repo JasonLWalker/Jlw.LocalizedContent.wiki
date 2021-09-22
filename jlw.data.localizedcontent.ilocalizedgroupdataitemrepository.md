@@ -10,7 +10,7 @@ Interface ILocalizedGroupDataItemRepository
  Implements the Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase{Jlw.Data.LocalizedContent.ILocalizedGroupDataItem, Jlw.Data.LocalizedContent.LocalizedGroupDataItem}
 
 ```csharp
-public interface ILocalizedGroupDataItemRepository : Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=0.0.0.1, Culture=neutral, PublicKeyToken=null],[Jlw.Data.LocalizedContent.LocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=0.0.0.1, Culture=neutral, PublicKeyToken=null]]
+public interface ILocalizedGroupDataItemRepository : Jlw.Utilities.Data.DbUtility.IModularDataRepositoryBase`2[[Jlw.Data.LocalizedContent.ILocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=0.0.0.1, Culture=neutral, PublicKeyToken=af4084084e118e9e],[Jlw.Data.LocalizedContent.LocalizedGroupDataItem, Jlw.Data.LocalizedContent, Version=0.0.0.1, Culture=neutral, PublicKeyToken=af4084084e118e9e]]
 ```
 
 Implements IModularDataRepositoryBase&lt;ILocalizedGroupDataItem, LocalizedGroupDataItem&gt;
