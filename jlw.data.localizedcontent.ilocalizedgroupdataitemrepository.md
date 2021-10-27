@@ -35,6 +35,46 @@ The o.
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
 System.Object.
 
+### **GetItemValue&lt;T&gt;(String, String)**
+
+
+
+```csharp
+T GetItemValue<T>(string groupKey, string key)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`groupKey` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+`key` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+#### Returns
+
+T<br>
+
+### **GetItems(String, String)**
+
+
+
+```csharp
+IEnumerable<ILocalizedGroupDataItem> GetItems(string groupKey, string language)
+```
+
+#### Parameters
+
+`groupKey` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+`language` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+#### Returns
+
+[IEnumerable&lt;ILocalizedGroupDataItem&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+
 ---
 
 [`< Back`](./)

@@ -18,6 +18,32 @@ Implements IDataTablesInput
 
 ## Properties
 
+### **GroupKey**
+
+Gets or sets the group key.
+
+```csharp
+public string GroupKey { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The group key.
+
+### **FieldKey**
+
+Gets or sets the field key.
+
+```csharp
+public string FieldKey { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+The field key.
+
 ### **Id**
 
 Gets or sets the identifier.
@@ -30,6 +56,18 @@ public long Id { get; set; }
 
 [Int64](https://docs.microsoft.com/en-us/dotnet/api/system.int64)<br>
 The identifier.
+
+### **GroupFilter**
+
+
+
+```csharp
+public string GroupFilter { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **draw**
 
